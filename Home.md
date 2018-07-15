@@ -37,7 +37,7 @@ Ritual Process
     
     b. Directly order the assembled [[Devii]], that they may act as a team.
         
-        I. Starting with the lead [Magus] each celebrant should have the opportunity to add demands by voice or by [flame][farite]
+        I. Starting with the lead [Magus] each celebrant should have the opportunity to add demands by voice or by [flame][ifrit]
         
         II. [High Magus][rank] restates in powerful summary, the binding requirements of the [[mass]]
     
